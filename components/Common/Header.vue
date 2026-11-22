@@ -53,7 +53,7 @@
       <form class="header-search" role="search" @submit.prevent="handleSearch">
         <input v-model="search" name="kw" aria-label="搜索课程或讲师" placeholder="搜索课程或讲师…" />
         <button type="submit" aria-label="搜索">
-          <img class="search-icon" src="https://asset.roncoos.com/static/search.png" width="18" height="18" alt="" loading="eager" />
+          <img class="search-icon" src="https://asset.roncoo.com/static/search.png" width="18" height="18" alt="" loading="eager" />
         </button>
       </form>
       <NuxtLink class="learning-link" to="/account/course">

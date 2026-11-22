@@ -6,7 +6,7 @@
   <div class="study-shell">
     <header class="study-header">
       <NuxtLink class="study-back" to="/account/course">
-        <img class="back-icon" src="https://asset.roncoos.com/static/return.png" width="16" height="16" alt="" loading="eager" />
+        <img class="back-icon" src="https://asset.roncoo.com/static/return.png" width="16" height="16" alt="" loading="eager" />
         我的课程
       </NuxtLink>
       <NuxtLink v-if="course" class="study-title" :to="{ path: '/course/detail', query: { id: course.id } }">{{ course.courseName }}</NuxtLink>

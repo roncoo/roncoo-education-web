@@ -26,7 +26,7 @@
         <div class="legal-links">
           <a v-if="info?.websiteIcp" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">{{ info.websiteIcp }}</a>
           <a v-if="info?.websitePrn" class="prn-link" :href="'https://beian.mps.gov.cn/#/query/webSearch?code=' + info.websitePrnNo" target="_blank" rel="noopener noreferrer">
-            <img class="prn-icon" src="https://asset.roncoos.com/static/emblem.png" width="12" height="12" alt="" loading="eager" />
+            <img class="prn-icon" src="https://asset.roncoo.com/static/emblem.png" width="12" height="12" alt="" loading="eager" />
             {{ info.websitePrn }}
           </a>
         </div>
