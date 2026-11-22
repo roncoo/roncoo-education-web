@@ -1,4 +1,5 @@
 <script setup>
+  import defaultAvatar from '~/assets/images/default-avatar.svg'
   import { courseApi } from '~/api/course'
   import useTable from '~/utils/table'
   const props = defineProps({ courseId: { type: [String, Number], default: '' }, showPage: { type: Boolean, default: true } })
@@ -45,7 +46,7 @@
     />
     <template v-if="!page.loading && !page.error">
       <article v-for="item in page.list" :key="item.id" class="comment-item">
-        <CommonImage class="comment-avatar" :src="item.usersVO?.userHead" :alt="item.usersVO?.nickname || '学员'" :width="40" :height="40" />
+        <CommonImage class="comment-avatar" :src="item.usersVO?.userHead || defaultAvatar" :alt="item.usersVO?.nickname || '学员'" :width="40" :height="40" />
         <div>
           <strong>{{ item.usersVO?.nickname || '学员' }}</strong>
           <p>{{ item.commentText }}</p>

@@ -1,4 +1,5 @@
 <script setup>
+  import defaultAvatar from '~/assets/images/default-avatar.svg'
   import { userApi } from '~/api/user'
   const { data: website } = useWebsite()
   const user = ref({}),
@@ -83,7 +84,7 @@
               <ElButton class="save" native-type="submit" type="primary" :loading="saving">保存资料</ElButton>
             </form>
             <div class="profile-avatar">
-              <CommonImage :src="user.userHead" :alt="user.nickname || '个人头像'" :width="96" :height="96" />
+              <CommonImage :src="user.userHead || defaultAvatar" :alt="user.nickname || '个人头像'" :width="96" :height="96" />
               <p>个人头像</p>
             </div>
           </div>

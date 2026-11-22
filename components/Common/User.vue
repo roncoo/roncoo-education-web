@@ -1,4 +1,5 @@
 <script setup>
+  import defaultAvatar from '~/assets/images/default-avatar.svg'
   import { userApi } from '~/api/user'
   import { logout } from '~/utils/login'
 
@@ -27,7 +28,7 @@
   <client-only>
     <el-dropdown>
       <button type="button" class="el-dropdown-link" aria-label="个人中心菜单">
-        <CommonImage class="header-image" :src="userInfo?.userHead" alt="个人头像" :width="36" :height="36" />
+        <CommonImage class="header-image" :src="userInfo?.userHead || defaultAvatar" alt="个人头像" :width="36" :height="36" />
       </button>
       <template #dropdown>
         <el-dropdown-menu>
